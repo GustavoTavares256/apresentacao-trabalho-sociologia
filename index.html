@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trabalho Sociologia CMS | Homofobia</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-card">
+      <div class="loader-logo">
+        <i class="fa-solid fa-rainbow"></i>
+      </div>
+      <h2>Carregando apresentação</h2>
+      <p>Trabalho Sociologia CMS • Homofobia</p>
+    </div>
+  </div>
+
+  <!-- Elementos Visuais de Fundo -->
+  <div class="progress" id="progress"></div>
+  <div class="bg-grid"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <!-- Barra Superior -->
+  <header class="topbar">
+    <div class="brand">
+      <i class="fa-solid fa-rainbow"></i>
+      <div>
+        <strong>TC Sociologia</strong>
+        <span>Homofobia e Sociedade</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button onclick="togglePresenter()" title="Modo apresentador">
+        <i class="fa-solid fa-chalkboard-user"></i>
+      </button>
+      <button onclick="toggleTheme()" title="Tema claro/escuro">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <button onclick="toggleFullscreen()" title="Tela cheia">
+        <i class="fa-solid fa-expand"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Lateral -->
+  <aside class="sidebar">
+    <button onclick="goToSlide(0)">Início</button>
+    <button onclick="goToSlide(1)">Objetivo</button>
+    <button onclick="goToSlide(2)">Conceito</button>
+    <button onclick="goToSlide(3)">Social</button>
+    <button onclick="goToSlide(4)">Tipos</button>
+    <button onclick="goToSlide(5)">Lei</button>
+    <button onclick="goToSlide(6)">Agir</button>
+    <button onclick="goToSlide(7)">Mitos</button>
+    <button onclick="goToSlide(8)">Caso</button>
+    <button onclick="goToSlide(9)">Quiz</button>
+    <button onclick="goToSlide(10)">Final</button>
+  </aside>
+
+  <!-- Container de Slides -->
+  <main class="slides">
+
+    <!-- Slide 1: Início -->
+    <section class="slide active" data-note="Abra com calma. Explique que o tema será tratado com respeito, seriedade e olhar sociológico.">
+      <div class="glass hero">
+        <div class="content">
+          <span class="tag">
+            <i class="fa-solid fa-rainbow"></i>
+            TC de Sociologia
+          </span>
+          <h1>Homofobia</h1>
+          <p>
+            Uma análise sociológica sobre preconceito, exclusão, violência,
+            direitos humanos e respeito à diversidade.
+          </p>
+          <div class="btn-group">
+            <button class="primary-btn" onclick="nextSlide()">
+              Começar apresentação
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="ghost-btn" onclick="openModal('Dica de abertura', 'Comece dizendo: Hoje vamos falar sobre homofobia não apenas como atitude individual, mas como um problema social que afeta direitos, segurança, dignidade e convivência.')">
+              <i class="fa-solid fa-circle-info"></i>
+              Dica de fala
+            </button>
+          </div>
+        </div>
+
+        <div class="orb-wrap">
+          <div class="orb">RESPEITO</div>
+          <span class="float-chip chip-a">Direitos</span>
+          <span class="float-chip chip-b">Cidadania</span>
+          <span class="float-chip chip-c">Diversidade</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: Objetivo -->
+    <section class="slide" data-note="Explique o objetivo do trabalho e mostre que o foco não é atacar pessoas, mas entender um problema social.">
+      <div class="glass">
+        <div class="content">
+          <span class="tag">
+            <i class="fa-solid fa-bullseye"></i>
+            Problema e objetivo
+          </span>
+          <h2>Por que falar sobre a homofobia?</h2>
+          <p>
+            A homofobia não é apenas uma opinião pessoal. Ela pode gerar exclusão,
+            medo, desigualdade e violência. O objetivo desta apresentação é explicar
+            como esse preconceito funciona socialmente e como pode ser combatido.
+          </p>
+        </div>
+        <div class="big-card">
+          <i class="fa-solid fa-users-viewfinder"></i>
+          <h3>Problema social</h3>
+          <p>
+            Quando uma pessoa precisa esconder quem é para ser aceita, existe
+            uma falha na convivência, na cidadania e no respeito aos direitos humanos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Conceito -->
+    <section class="slide" data-note="Aqui você define o tema. Use os cards clicáveis para mostrar que homofobia aparece de várias formas.">
+      <div class="glass">
+        <div class="content">
+          <span class="tag">
+            <i class="fa-solid fa-book"></i>
+            Conceito
+          </span>
+          <h2>O que é homofobia?</h2>
+          <p>
+            Homofobia é a discriminação, rejection, preconceito ou violência contra
+            pessoas LGBTQIA+ por causa da orientação sexual real ou presumida.
+          </p>
+        </div>
+
+        <div class="cards">
+          <button class="card" onclick="openModal('Homofobia verbal', 'Aparece em xingamentos, piadas ofensivas, apelidos e comentários que humilham ou inferiorizam pessoas LGBTQIA+.')">
+            <i class="fa-solid fa-comments"></i>
+            <h3>Verbal</h3>
+            <p>Piadas, insultos e discursos ofensivos.</p>
+          </button>
+
+          <button class="card" onclick="openModal('Homofobia social', 'Acontece quando a pessoa é excluída da família, escola, trabalho, amizades ou espaços públicos.')">
+            <i class="fa-solid fa-user-slash"></i>
+            <h3>Social</h3>
+            <p>Exclusão, isolamento e rejeição.</p>
+          </button>
+
+          <button class="card" onclick="openModal('Homofobia institucional', 'Quando instituições deixam de acolher, proteger ou garantir direitos de forma igualitária.')">
+            <i class="fa-solid fa-building-columns"></i>
+            <h3>Institucional</h3>
+            <p>Barreiras no acesso a direitos.</p>
+          </button>
+
+          <button class="card" onclick="openModal('Violência', 'Pode envolver ameaças, agressões físicas, violência psicológica e crimes motivados por ódio.')">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <h3>Violência</h3>
+            <p>Agressões físicas e psicológicas.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Sociologia -->
+    <section class="slide" data-note="Explique que a sociologia analisa como a sociedade cria padrões e exclui quem foge deles.">
+      <div class="glass">
+        <div class="content">
+          <span class="tag">
+            <i class="fa-solid fa-users"></i>
+            Sociologia
+          </span>
+          <h2>Por que é social?</h2>
+          <p>
+            Porque o preconceito é aprendido, repetido e reforçado por discursos,
+            costumes, instituições, normas de gênero e desigualdades de poder.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="item">
+            <strong>01</strong>
+            <div>
+              <h3>Cultura</h3>
+              <p>Preconceitos podem ser tratados como “normais” quando são repetidos.</p>
+            </div>
+          </div>
+          <div class="item">
+            <strong>02</strong>
+            <div>
+              <h3>Desinformação</h3>
+              <p>Falta de conhecimento aumenta julgamentos, medo e estereótipos.</p>
+            </div>
+          </div>
+          <div class="item">
+            <strong>03</strong>
+            <div>
+              <h3>Poder</h3>
+              <p>Alguns grupos são colocados como “padrão” e outros como “errados”.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Tipos Ocultos -->
+    <section class="slide" data-note="Mostre que o preconceito não é só agressão física. Ele também pode estar em palavras, exclusões e omissões.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-layer-group"></i>
+          Tipos de homofobia
+        </span>
+        <h2>Nem sempre aparece de forma óbvia</h2>
+        <p>
+          Muitas vezes vem disfarçada de “brincadeira”, “opinião” ou “tradição”.
+          Clique nos cards para revelar.
+        </p>
+
+        <div class="flip-grid">
+          <button class="flip-card" onclick="openModal('Microagressões', 'São frases, piadas ou atitudes pequenas que parecem inofensivas, mas reforçam humilhação e exclusão.')">
+            <span>“É só piada”</span>
+            <i class="fa-solid fa-mask"></i>
+          </button>
+          <button class="flip-card" onclick="openModal('Silenciamento', 'Acontece quando o tema é evitado, quando a pessoa não pode falar sobre quem é ou quando sua existência é invisibilizada.')">
+            <span>Silenciamento</span>
+            <i class="fa-solid fa-eye-slash"></i>
+          </button>
+          <button class="flip-card" onclick="openModal('Exclusão social', 'Ocorre quando alguém é afastado de grupos, oportunidades, família, escola ou trabalho por preconceito.')">
+            <span>Exclusão</span>
+            <i class="fa-solid fa-user-xmark"></i>
+          </button>
+          <button class="flip-card" onclick="openModal('Discurso de ódio', 'Mensagens que incentivam desprezo, ameaça ou violência contra pessoas LGBTQIA+ são formas graves de preconceito.')">
+            <span>Discurso de ódio</span>
+            <i class="fa-solid fa-bullhorn"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 6: Lei e Cidadania -->
+    <section class="slide" data-note="Este slide dá peso ao trabalho. Fale que respeito também envolve cidadania e direitos.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-scale-balanced"></i>
+          Lei e cidadania
+        </span>
+        <h2>Homofobia também é questão de direitos</h2>
+        <p>
+          No Brasil, o STF decidiu em 2019 enquadrar atos de homofobia e transfobia
+          como crimes de racismo enquanto não houver lei específica.
+        </p>
+        <div class="law-box">
+          <i class="fa-solid fa-gavel"></i>
+          <div>
+            <h3>Ideia central</h3>
+            <p>
+              Respeitar pessoas LGBTQIA+ não é favor. É cidadania, dignidade,
+              liberdade e igualdade perante a lei.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Como Agir -->
+    <section class="slide" data-note="Aqui entra a parte prática. Clique nos botões e explique como agir no cotidiano.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          Interativo
+        </span>
+        <h2>Como podemos agir?</h2>
+        <p>Clique em cada botão para abrir orientações práticas.</p>
+
+        <div class="interactive-grid">
+          <button onclick="openModal('Como respeitar?', 'Use o nome e os pronomes corretos. Não faça piadas ofensivas. Não exponha a vida pessoal de alguém. Escute antes de julgar. Trate a pessoa com dignidade.')">
+            <i class="fa-solid fa-heart"></i>
+            <span>Como respeitar</span>
+          </button>
+          <button onclick="openModal('Meios de solução', 'Educação, diálogo, campanhas de conscientização, acolhimento, leis de proteção, apoio psicológico e denúncia são caminhos importantes.')">
+            <i class="fa-solid fa-lightbulb"></i>
+            <span>Meios de solução</span>
+          </button>
+          <button onclick="openModal('Como denunciar?', 'Em caso de ameaça ou agressão, procure a polícia. Em violações de direitos humanos, o Disque 100 funciona 24h. Guarde provas, prints, mensagens e testemunhas.')">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Como denunciar</span>
+          </button>
+          <button onclick="openModal('Como evitar?', 'Evite xingamentos, estereótipos, piadas e comentários invasivos. Não compartilhe discurso de ódio. Intervenha com respeito quando presenciar preconceito.')">
+            <i class="fa-solid fa-ban"></i>
+            <span>Como evitar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Mitos x Realidade -->
+    <section class="slide" data-note="Este slide é ótimo para envolver a sala. Clique em cada mito e explique a realidade.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-mask"></i>
+          Mitos x realidade
+        </span>
+        <h2>Clique para revelar</h2>
+
+        <div class="myths">
+          <button onclick="openModal('Mito: é só brincadeira', 'Realidade: piadas ofensivas reforçam humilhação, medo e exclusão. O humor não deve servir para diminuir pessoas.')">
+            “É só brincadeira”
+          </button>
+          <button onclick="openModal('Mito: é apenas opinião', 'Realidade: opinião não justifica desrespeito, ameaça, discriminação ou violência contra a dignidade de outra pessoa.')">
+            “É apenas opinião”
+          </button>
+          <button onclick="openModal('Mito: não tem problema', 'Realidade: a homofobia afeta saúde mental, segurança, permanência escolar, trabalho e convivência social.')">
+            “Não tem problema”
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9: Estudo de Caso -->
+    <section class="slide" data-note="Peça para a turma responder antes de clicar. Isso mostra interação real com a sala.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-people-arrows"></i>
+          Estudo de caso
+        </span>
+        <h2>O que você faria?</h2>
+        <p>
+          Um aluno sofre piadas ofensivas diariamente na escola.
+          Qual seria a melhor atitude?
+        </p>
+
+        <div class="quiz">
+          <button onclick="wrongAnswer(this)">Ignorar para não criar confusão.</button>
+          <button onclick="rightAnswer(this)">Apoiar a vítima e comunicar um responsável.</button>
+          <button onclick="wrongAnswer(this)">Rir junto para se enturmar.</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10: Quiz Rápido -->
+    <section class="slide" data-note="Use este quiz para chamar alguém da turma. A pontuação aparece no final.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-gamepad"></i>
+          Quiz rápido
+        </span>
+        <h2>Pergunta para a turma</h2>
+        <p>Qual atitude ajuda no combate à homofobia?</p>
+
+        <div class="quiz">
+          <button onclick="wrongAnswer(this)">Ignorar piadas ofensivas para evitar conflito.</button>
+          <button onclick="rightAnswer(this)">Questionar preconceitos e apoiar quem sofre discriminação.</button>
+          <button onclick="wrongAnswer(this)">Dizer que isso é apenas opinião individual.</button>
+        </div>
+
+        <div class="score-box">
+          Pontuação: <strong id="score">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 11: Finalização (O slide do print original) -->
+    <section class="slide" data-note="Finalize com impacto. Diga a frase com pausa, firmeza e agradeça a atenção de todos.">
+      <div class="glass full">
+        <span class="tag">
+          <i class="fa-solid fa-flag"></i>
+          Conclusão
+        </span>
+
+        <p class="quote">
+          Combater a homofobia é defender igualdade, dignidade humana, liberdade e uma convivência mais justa para todos.
+        </p>
+
+        <!-- Bloco de Referências Usadas -->
+        <div class="references">
+          <h3>Referências usadas</h3>
+          <p>STF — Criminalização da homofobia e transfobia, 2019.</p>
+          <p>Gov.br — Disque 100: denúncia de violações de direitos humanos.</p>
+          <button class="copy-btn" onclick="navigator.clipboard.writeText('STF — Criminalização da homofobia e transfobia, 2019.\nGov.br — Disque 100: denúncia de violações de direitos humanos.'); alert('Referências copiadas!')">
+            <i class="fa-solid fa-copy"></i> Copiar referências
+          </button>
+        </div>
+
+        <!-- Seção dos Créditos Corrigida -->
+        <div class="credits">
+          <div>
+            <span>Slide Programado Por</span>
+            <h3>Gustavo Tavares</h3>
+          </div>
+          <div>
+            <span>Equipe</span>
+            <h3>Gustavo • Leonardo • Yuri • Ravi • Samuel • Kauê</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Controles Flutuantes Inferiores (Fica fora da main) -->
+  <div class="controls">
+    <button onclick="prevSlide()" title="Slide anterior">
+      <i class="fa-solid fa-arrow-left"></i>
+    </button>
+    <div id="counter">1 / 11</div>
+    <button onclick="nextSlide()" title="Próximo slide">
+      <i class="fa-solid fa-arrow-right"></i>
+    </button>
+  </div>
+
+  <!-- Notas do Apresentador -->
+  <div class="presenter-note" id="presenterNote">
+    <strong>Nota do Apresentador:</strong>
+    <span id="noteText">Anotações do slide atual aparecerão aqui.</span>
+  </div>
+
+  <!-- Janela Modal Dinâmica -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="close" onclick="closeModal()">&times;</button>
+      <h3 id="modalTitle">Título do Modal</h3>
+      <p id="modalText">Texto explicativo aqui...</p>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
